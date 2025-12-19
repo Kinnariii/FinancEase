@@ -1,24 +1,54 @@
-# Full Stack AI Fianace Platform with Next JS, Supabase, Tailwind, Prisma, Inngest, ArcJet, Shadcn UI Tutorial 🔥🔥
-## https://youtu.be/egS6fnZAdzk
+# FinancEase 💰
 
-<img width="1470" alt="Screenshot 2024-12-10 at 9 45 45 AM" src="https://github.com/user-attachments/assets/1bc50b85-b421-4122-8ba4-ae68b2b61432">
+## Full Stack AI Finance Platform
 
-### Make sure to create a `.env` file with following variables -
+FinancEase is a full-stack AI-powered finance platform that helps users track expenses, analyze spending patterns, and receive intelligent financial insights for better decision-making.
 
-```
-DATABASE_URL=
-DIRECT_URL=
+---
 
-NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=
-CLERK_SECRET_KEY=
-NEXT_PUBLIC_CLERK_SIGN_IN_URL=/sign-in
-NEXT_PUBLIC_CLERK_SIGN_UP_URL=/sign-up
-NEXT_PUBLIC_CLERK_AFTER_SIGN_IN_URL=/onboarding
-NEXT_PUBLIC_CLERK_AFTER_SIGN_UP_URL=/onboarding
+## 🚀 Features
+- User authentication & secure access
+- Expense tracking and categorization
+- AI-generated spending insights
+- Responsive UI with dark mode
+- Background jobs for analytics & reports
 
-GEMINI_API_KEY=
+---
 
-RESEND_API_KEY=
+## 🛠️ Tech Stack
 
-ARCJET_KEY=
-```
+### Frontend
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- Shadcn UI
+
+### Backend
+- Next.js API Routes / Server Actions
+- Supabase (Auth + PostgreSQL)
+- Prisma ORM
+
+### AI & Background Jobs
+- OpenAI API
+- Inngest
+
+### Security & DevOps
+- ArcJet (Rate limiting & protection)
+- Vercel (Deployment)
+
+---
+
+## 👩‍💻 Author
+**Kinnari Dodiya**  
+IIIT Surat | B.Tech ECE (2028)
+
+---
+
+## 📌 Getting Started
+
+```bash
+git clone https://github.com/your-username/FinancEase.git
+cd FinancEase
+npm install
+npm run dev
